@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>עוטפים את נריה</title>
+<meta name="claude:search" content="לוח שנה שיתופי ועליז בשם עוטפים את נריה, לקביעת זמני ביקור ל־21 ימים קדימה, בתצוגה שבועית עם תאריך לועזי ועברי. כל אחד קובע, משנה או מבטל זמן בטווח שעות חופשי, והלוח מראה אילו שעות מכוסות. עיצוב מאויר עם שמיים, גבעות ופרחים וגלריית תמונות פולארויד.">
+<meta name="description" content="קובעים זמן איכות עם נריה. בוחרים יום ושעה, ורואים מתי מישהו כבר לידו.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="עוטפים את נריה">
+<meta property="og:description" content="קובעים זמן איכות עם נריה. בוחרים יום ושעה, ורואים מתי מישהו כבר לידו.">
+<meta property="og:image" content="https://ehud-naos.github.io/neria/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://ehud-naos.github.io/neria/">
+<meta property="og:locale" content="he_IL">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/neria.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gveret+Levin&family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fffdf6;--card:#ffffff;--ink:#23304a;--mute:#6b7590;--line:#ece8dc;--soft:#fbf8ef;--sky:#aee0ff;--sun:#ffcf33;--grass:#6cbf5f;--coral:#ff6b5b;--plum:#8f6ee0;--hand:"Gveret Levin","Rubik",cursive}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Rubik,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+button,input,select{font:inherit}button{cursor:pointer}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{border:0;border-radius:999px;padding:13px 26px;font-weight:700;font-size:17px;min-height:50px;display:inline-flex;align-items:center;gap:8px}
+.btn:focus-visible,.ic:focus-visible,.pol:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
+.pri{background:var(--coral);color:#fff;box-shadow:0 5px 0 #d94a3b;transform:translateY(-2px);transition:transform .12s,box-shadow .12s}.pri:active{transform:translateY(1px);box-shadow:0 2px 0 #d94a3b}
+h2.hand{font-family:var(--hand);font-size:clamp(34px,5vw,44px);line-height:1;margin:0;font-weight:400}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;overflow:hidden;background:linear-gradient(to bottom,var(--sky),#e6f6ff 70%);padding:40px 0 150px}
+.scene{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.cloud{animation:drift 40s linear infinite alternate}
+@keyframes drift{to{transform:translateX(60px)}}
+.hgrid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:center}
+.hero h1{font-family:var(--hand);font-weight:400;font-size:clamp(58px,10vw,112px);line-height:1.05;margin:0 0 18px;color:var(--ink)}
+.hero h1 span{position:relative;display:inline-block}
+.hero h1 span::after{content:"";position:absolute;inset-inline:-4px;bottom:6px;height:18px;background:var(--sun);border-radius:12px 4px 14px 6px;z-index:-1;transform:rotate(-1.5deg)}
+.hero p{margin:0 0 24px;max-width:46ch;font-size:19px;background:rgba(255,255,255,.88);color:#23304a;padding:12px 18px;border-radius:18px 22px 16px 24px;box-shadow:0 4px 0 rgba(35,48,74,.08)}
+.hacts{display:flex;flex-wrap:wrap;gap:12px}
+.ghost{background:#fff;color:var(--ink);box-shadow:0 5px 0 #cfe3f0}
+.photo{position:relative;width:clamp(190px,28vw,300px);aspect-ratio:1;transform:rotate(3deg)}
+.photo img{width:100%;height:100%;object-fit:cover;border-radius:46% 54% 42% 58%/55% 45% 55% 45%;border:8px solid #fff;box-shadow:0 18px 0 -6px rgba(35,48,74,.18)}
+.photo .tape{position:absolute;top:-6px;right:30%;width:100px;height:30px;background:rgba(255,207,51,.85);transform:rotate(-8deg);border-radius:3px}
+.photo .sticker{position:absolute;bottom:4%;left:-4%;width:76px;height:76px}
+.photo .sticker2{position:absolute;top:8%;left:-12%;width:58px;height:58px;transform:rotate(-15deg)}
+@media(max-width:720px){.hero{padding:28px 0 140px}.hgrid{grid-template-columns:1fr;gap:18px;text-align:center}.photo{margin:0 auto;order:-1}.hero p{margin-inline:auto}.hacts{justify-content:center}}
+</style>
+<section class="hero">
+  <svg class="scene" viewBox="0 0 1440 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <g transform="translate(520 112) scale(.72)"><g stroke="#ffcf33" stroke-width="7" stroke-linecap="round"><path d="M0-78v-22M0 78v22M-78 0h-22M78 0h22M-55-55l-15-15M55 55l15 15M-55 55l-15 15M55-55l15-15"/></g><circle r="56" fill="#ffcf33"/><circle r="56" fill="none" stroke="#f5b400" stroke-width="4" stroke-dasharray="8 10"/></g>
+    <g class="cloud" fill="#fff" opacity=".95"><ellipse cx="260" cy="110" rx="70" ry="30"/><ellipse cx="310" cy="92" rx="50" ry="36"/><ellipse cx="215" cy="100" rx="40" ry="26"/></g>
+    <g class="cloud" fill="#fff" opacity=".8" style="animation-duration:55s"><ellipse cx="820" cy="70" rx="60" ry="22"/><ellipse cx="860" cy="56" rx="40" ry="28"/></g>
+    <path d="M0 470 C 200 400, 380 430, 560 450 S 900 380, 1100 420 S 1350 400, 1440 430 V640 H0Z" fill="#a8dc8c"/>
+    <path d="M0 520 C 240 470, 420 500, 700 510 S 1100 460, 1440 500 V640 H0Z" fill="#7fca6a"/>
+    <path d="M760 640 C 700 590, 820 560, 760 520 S 700 480, 720 460" stroke="#d9a86c" stroke-width="26" fill="none" stroke-linecap="round" opacity=".8"/>
+    <path d="M0 580 C 300 545, 600 575, 900 565 S 1300 545, 1440 560 V640 H0Z" fill="#5db552"/>
+    <g id="flowers"></g>
+  </svg>
+  <div class="wrap hgrid">
+    <div>
+      <h1>עוטפים את <span>נריה</span></h1>
+      <p>בחרו יום ושעה ובואו לבלות זמן איכות עם נריה. בלוח רואים אילו שעות כבר מכוסות ואיפה עוד חסר מישהו לידו.</p>
+      <div class="hacts">
+        <button class="btn pri" id="bookBtn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>קביעת זמן איכות</button>
+      </div>
+    </div>
+    <div class="photo">
+      <img alt="נריה" src="img/neria.jpg">
+      <span class="tape"></span>
+      <svg class="sticker" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="36" fill="#ff6b5b" stroke="#fff" stroke-width="5"/><path d="M40 58s-17-10-17-22c0-6 5-10 10-10 3.5 0 5.8 2 7 4 1.2-2 3.5-4 7-4 5 0 10 4 10 10 0 12-17 22-17 22z" fill="#fff"/></svg>
+      <svg class="sticker2" viewBox="0 0 60 60" aria-hidden="true"><g fill="#8f6ee0"><circle cx="30" cy="14" r="10"/><circle cx="46" cy="30" r="10"/><circle cx="30" cy="46" r="10"/><circle cx="14" cy="30" r="10"/></g><circle cx="30" cy="30" r="9" fill="#ffcf33" stroke="#fff" stroke-width="3"/></svg>
+    </div>
+  </div>
+</section>
+
+<style>
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:-92px;position:relative;z-index:2}
+.stat{background:var(--card);border-radius:22px;padding:18px 22px;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink)}
+.stat:nth-child(1){transform:rotate(-1deg)}.stat:nth-child(3){transform:rotate(1deg)}
+.stat b{display:block;font-size:clamp(24px,4vw,36px);line-height:1.1;font-weight:800}
+.stat span{color:var(--mute);font-size:14px}
+.stat.warn b{color:var(--coral)}
+.ring{display:flex;align-items:center;gap:14px}.ring svg{flex:none}
+@media(max-width:620px){.stats{grid-template-columns:1fr 1fr;gap:12px}.stat{padding:14px 16px;box-shadow:4px 4px 0 var(--ink)}.stat:last-child{grid-column:1/-1}.ring svg{width:40px;height:40px}.ring{gap:10px}}
+</style>
+<div class="wrap">
+  <div class="stats">
+    <div class="stat ring"><svg width="54" height="54" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" fill="none" stroke="var(--line)" stroke-width="5"/><circle id="ringArc" cx="18" cy="18" r="15" fill="none" stroke="var(--grass)" stroke-width="5" stroke-linecap="round" stroke-dasharray="0 100" pathLength="100" transform="rotate(-90 18 18)"/></svg><div><b id="sWeek">–</b><span>מכוסה בשבוע הקרוב</span></div></div>
+    <div class="stat"><b id="sToday">–</b><span>שעות ביקור מכוסות היום</span></div>
+    <div class="stat warn"><b id="sGap">–</b><span>השעות הפנויות הבאות</span></div>
+  </div>
+</div>
+
+<style>
+.quote{position:relative;margin:56px 0 0;background:var(--sun);color:#23304a;padding:56px 0 50px;text-align:center}
+.quote::before,.quote::after{content:"";position:absolute;inset-inline:0;height:24px;background:radial-gradient(circle at 12px 0,var(--bg) 12px,transparent 13px) 0 0/24px 24px repeat-x}
+.quote::before{top:-1px}
+.quote::after{bottom:-1px;transform:scaleY(-1)}
+.quote blockquote{margin:0 auto;max-width:900px;font-family:var(--hand);font-size:clamp(40px,7vw,76px);line-height:1;position:relative}
+.quote .qm{color:var(--coral)}
+.quote cite{display:block;margin-top:16px;font-style:normal;font-size:16px;font-weight:500}
+</style>
+<section class="quote">
+  <div class="wrap">
+    <blockquote><span class="qm">״</span>פראייר מי שעומד מהצד ולא לוקח חלק<span class="qm">״</span></blockquote>
+    <cite>נריה, מתוך פוסט שכתב ב־8 במאי 2026</cite>
+  </div>
+</section>
+
+<style>
+.strip{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:40px 14px 46px;margin:6px -8px -20px;scrollbar-width:none;justify-content:safe center}
+.strip::-webkit-scrollbar{display:none}
+.pol{flex:none;position:relative;scroll-snap-align:center;border:0;background:#fff;padding:10px 10px 34px;border-radius:4px;box-shadow:0 10px 24px rgba(35,48,74,.16);transform:rotate(var(--r));transition:transform .25s;cursor:zoom-in}
+.pol::before{content:"";position:absolute;top:-12px;left:50%;width:84px;height:26px;margin-left:-42px;background:var(--tape);opacity:.85;transform:rotate(calc(var(--r)*-2));border-radius:2px}
+.pol:hover,.pol:focus-visible{transform:rotate(calc(var(--r)*-.6)) translateY(-10px) scale(1.05);z-index:1;box-shadow:0 18px 34px rgba(35,48,74,.22)}
+.pol img{display:block;height:clamp(170px,15vw,180px);aspect-ratio:var(--ar);width:auto;object-fit:cover;border-radius:2px}
+@media(min-width:900px){.strip{flex-wrap:wrap;justify-content:center;gap:34px 18px;overflow:visible}}
+.lb{position:fixed;inset:0;background:rgba(35,48,74,.6);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;gap:16px;padding:20px;z-index:40}
+.lb[hidden]{display:none}
+.lbframe{position:relative;background:#fff;padding:12px 12px 44px;border-radius:6px;box-shadow:0 24px 60px rgba(0,0,0,.35);transform:rotate(-1.5deg);animation:pop .22s ease-out}
+@keyframes pop{from{transform:rotate(-1.5deg) scale(.85);opacity:0}}
+.lbframe img{display:block;max-width:min(64vw,640px);max-height:62vh;border-radius:2px}
+.lbframe::before{content:"";position:absolute;top:-14px;left:50%;width:110px;height:30px;margin-left:-55px;background:#ffcf33;opacity:.85;transform:rotate(3deg)}
+.lbn{flex:none;width:50px;height:50px;border-radius:50%;border:3px solid #23304a;background:#fff;color:#23304a;display:grid;place-items:center;box-shadow:3px 3px 0 #ffcf33}
+#lbX{position:absolute;top:-16px;left:-16px;width:40px;height:40px;border-radius:50%;border:3px solid #23304a;background:var(--coral);color:#fff;font-size:22px;line-height:1;display:grid;place-items:center}
+@media(max-width:600px){.lbframe img{max-width:78vw}.lbn{width:40px;height:40px}.lb{gap:8px;padding:10px}}
+</style>
+<section class="wrap">
+  <div class="strip" id="strip">
+    <button type="button" class="pol" style="--r:-3deg;--ar:900/600;--tape:#ffd23f" aria-label="הגדלת התמונה"><img alt="נריה" src="img/g1.jpg" loading="lazy"></button>
+    <button type="button" class="pol" style="--r:2.5deg;--ar:600/900;--tape:#9fd8ff" aria-label="הגדלת התמונה"><img alt="נריה" src="img/g2.jpg" loading="lazy"></button>
+    <button type="button" class="pol" style="--r:-1.5deg;--ar:675/900;--tape:#ff9b8f" aria-label="הגדלת התמונה"><img alt="נריה" src="img/g3.jpg" loading="lazy"></button>
+    <button type="button" class="pol" style="--r:2deg;--ar:675/900;--tape:#d4c2ff" aria-label="הגדלת התמונה"><img alt="נריה" src="img/g4.jpg" loading="lazy"></button>
+    <button type="button" class="pol" style="--r:3deg;--ar:900/506;--tape:#b8e3a6" aria-label="הגדלת התמונה"><img alt="נריה" src="img/g5.jpg" loading="lazy"></button>
+    <button type="button" class="pol" style="--r:-2deg;--ar:900/675;--tape:#ffd23f" aria-label="הגדלת התמונה"><img alt="נריה" src="img/g6.jpg" loading="lazy"></button>
+    <button type="button" class="pol" style="--r:-2.5deg;--ar:900/600;--tape:#ff9b8f" aria-label="הגדלת התמונה"><img alt="נריה" src="img/g7.jpg" loading="lazy"></button>
+  </div>
+</section>
+<div class="lb" id="lb" hidden>
+  <button class="lbn" id="lbPrev" aria-label="התמונה הקודמת"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>
+  <div class="lbframe"><img id="lbImg" alt="נריה"><button id="lbX" aria-label="סגירה">×</button></div>
+  <button class="lbn" id="lbNext" aria-label="התמונה הבאה"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+</div>
+
+
+<style>
+.calwrap{margin:30px auto 100px}
+.calh{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.calh .range{color:var(--mute);font-size:15px;margin-top:4px}
+.nav{display:flex;gap:8px;align-items:center}
+.ic{width:46px;height:46px;border-radius:50%;border:2px solid var(--ink);background:var(--card);color:var(--ink);display:grid;place-items:center}
+.ic:disabled{opacity:.3;cursor:default}
+.todayb{border-radius:999px;padding:0 20px;height:46px;border:2px solid var(--ink);background:var(--sun);color:#23304a;font-weight:700}
+.demo{font-size:13px;color:var(--mute);margin:0 0 10px}
+.cal{background:var(--card);border-radius:26px;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--sky);overflow:auto;max-height:min(74vh,780px)}
+.cgrid{display:grid;grid-template-columns:54px repeat(var(--n),minmax(0,1fr))}
+.chead{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:2px solid var(--line)}
+.dh{padding:12px 4px 10px;text-align:center;border-inline-start:1px solid var(--line)}
+.dh .dn{font-size:13px;color:var(--mute);display:block}
+.dh .dd{font-size:24px;font-weight:800;line-height:1;display:inline-grid;place-items:center;min-width:42px;height:42px;border-radius:50%;margin:2px 0}
+.dh .hd{display:block;font-size:12px;color:var(--plum);font-weight:500}
+.dh.today .dd{background:var(--coral);color:#fff;border-radius:48% 52% 45% 55%/55% 45% 55% 45%}
+.dh.today .dn{color:var(--coral);font-weight:700}
+.cov{height:6px;border-radius:3px;background:var(--line);margin:8px 12% 2px;overflow:hidden}
+.cov i{display:block;height:100%;background:var(--grass);border-radius:3px}
+.dh small{font-size:12px;color:var(--mute)}
+.hrs div{height:var(--h);font-size:12px;color:var(--mute);text-align:center;transform:translateY(-8px)}
+.hrs div:first-child{transform:none}
+.col{position:relative;border-inline-start:1px solid var(--line);height:calc(var(--h)*12);background-image:repeating-linear-gradient(to bottom,transparent 0 calc(var(--h) - 1px),var(--line) calc(var(--h) - 1px) var(--h));cursor:copy}
+.col.today{background-color:#fff8e6}
+.col .night{position:absolute;inset-inline:0;background:rgba(143,110,224,.05);pointer-events:none}
+.past{position:absolute;inset-inline:0;top:0;background:repeating-linear-gradient(135deg,transparent 0 6px,rgba(35,48,74,.04) 6px 12px);pointer-events:none}
+.now{position:absolute;inset-inline:0;height:3px;background:var(--coral);z-index:3;pointer-events:none;border-radius:2px}
+.now::before{content:"";position:absolute;right:-6px;top:-5px;width:13px;height:13px;border-radius:50%;background:var(--coral)}
+.ev{position:absolute;padding:2px 3px;z-index:2}
+.ev div{height:100%;border-radius:12px;padding:5px 8px;font-size:13px;font-weight:700;line-height:1.25;overflow:hidden;color:#23304a;border:2px solid rgba(35,48,74,.22)}
+.k0 div{background:#c9ebff}.k1 div{background:#ffe892}.k2 div{background:#cdeebf}.k3 div{background:#e2d6ff}
+.ev.me div{background:var(--coral);color:#fff;border-color:#d94a3b;cursor:pointer;box-shadow:3px 3px 0 #d94a3b}
+.ev span{display:block;font-weight:500;font-size:12px}
+.hover{position:absolute;inset-inline:3px;height:var(--h);border-radius:12px;border:2px dashed var(--coral);color:var(--coral);font-size:13px;font-weight:700;display:grid;place-items:center;pointer-events:none;z-index:1;background:rgba(255,107,91,.06)}
+:root{--h:46px}
+@media(max-width:700px){:root{--h:42px}.dh .dd{font-size:20px;min-width:34px;height:34px}.cgrid{grid-template-columns:42px repeat(var(--n),minmax(0,1fr))}.ev div{padding:4px 5px;font-size:12px}.cal{box-shadow:5px 5px 0 var(--sky)}}
+</style>
+<section class="wrap calwrap">
+  <div class="calh">
+    <div><h2 class="hand">לוח זמני האיכות</h2><div class="range" id="range"></div></div>
+    <div class="nav">
+      <button class="ic" id="prev" aria-label="הימים הקודמים"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>
+      <button class="todayb" id="toToday">היום</button>
+      <button class="ic" id="next" aria-label="הימים הבאים"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+    </div>
+  </div>
+  <p class="demo"><b>שעות הביקור 07:00–19:00.</b> לוחצים על שעה פנויה כדי לקבוע. כדי לשנות או לבטל, לוחצים על הזמן בלוח.</p>
+  <p class="demo" id="demoNote" hidden>בתצוגה המקדימה יש שני זמנים לדוגמה של ישראל ישראלי (המייל שלו לבדיקה: israel@example.com).</p>
+  <div class="cal" id="cal">
+    <div class="cgrid chead" id="chead"></div>
+    <div class="cgrid" id="cbody"></div>
+  </div>
+</section>
+
+<style>
+.ov{position:fixed;inset:0;background:rgba(19,32,58,.55);backdrop-filter:blur(3px);display:flex;align-items:center;justify-content:center;padding:16px;z-index:20}
+.ov[hidden]{display:none}
+.sheet{background:var(--card);color:var(--ink);border-radius:26px;width:100%;max-width:480px;max-height:94vh;overflow:auto;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--sun)}
+.shead{display:flex;align-items:center;gap:14px;padding:18px 22px;background:var(--sky);border-bottom:3px solid var(--ink)}
+.shead img{width:60px;height:60px;border-radius:46% 54% 42% 58%/55% 45% 55% 45%;object-fit:cover;border:3px solid #fff}
+.shead h2{margin:0;font-family:var(--hand);font-weight:400;font-size:34px;line-height:1}.shead p{margin:2px 0 0;font-size:14px}
+.sbody{padding:6px 22px 22px}
+label{display:block;font-size:14px;font-weight:500;margin:14px 0 5px}
+input,select{width:100%;font-size:16px;padding:11px 12px;border:2px solid var(--line);border-radius:14px;background:var(--soft);color:var(--ink);min-height:48px}
+input:focus-visible,select:focus-visible{outline:none;border-color:var(--plum)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pv{position:relative;height:16px;background:var(--line);border-radius:8px;overflow:hidden;margin-top:14px}
+.pv i{position:absolute;inset-block:0;background:var(--coral);border-radius:8px}
+.pvl{display:flex;justify-content:space-between;font-size:11px;color:var(--mute);margin-top:3px}
+.hint{font-size:13px;color:var(--mute);margin:6px 0 0}
+.err{color:var(--coral);font-size:14px;margin:10px 0 0;min-height:1.2em}
+.acts{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.acts .pri{flex:1;justify-content:center}
+.plain{background:var(--card);border:2px solid var(--ink);color:var(--ink)}
+.danger{background:none;border:0;color:var(--coral);font-weight:700;padding:10px 4px;margin-top:6px}
+.danger.sure{background:var(--coral);color:#fff;border-radius:999px;padding:10px 18px}
+.done{text-align:center;padding:26px 22px}
+.done h2{margin:12px 0 6px;font-family:var(--hand);font-weight:400;font-size:44px;line-height:1}.done p{color:var(--mute);margin:0}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#23304a;color:#fff;padding:12px 22px;border-radius:999px;z-index:30;font-weight:500}
+.toast[hidden]{display:none}
+</style>
+<div class="ov" id="ov" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="fTitle">
+    <div class="shead"><img alt="" src="img/neria.jpg"><div><h2 id="fTitle">זמן איכות עם נריה</h2><p id="fSub">בחרו יום ושעות</p></div></div>
+    <form class="sbody" id="form" novalidate>
+      <label for="fDay">יום</label>
+      <select id="fDay"></select>
+      <div class="two">
+        <div><label for="fFrom">משעה</label><select id="fFrom"></select></div>
+        <div><label for="fTo">עד שעה</label><select id="fTo"></select></div>
+      </div>
+      <div class="pv" id="pv"></div>
+      <div class="pvl"><span>07</span><span>10</span><span>13</span><span>16</span><span>19</span></div>
+      <p class="hint" id="hint"></p>
+      <div id="who">
+        <label for="fName">שם</label>
+        <input id="fName" autocomplete="name">
+        <label for="fEmail">מייל (לאישור ולקישור לשינוי)</label>
+        <input id="fEmail" type="email" dir="ltr" autocomplete="email">
+        <label for="fPhone">טלפון (לא חובה)</label>
+        <input id="fPhone" type="tel" dir="ltr" autocomplete="tel">
+        <p class="hint">בלוח מוצגות רק השעות. השם והפרטים לא מוצגים לאף אחד.</p>
+      </div>
+      <div id="auth" hidden>
+        <label for="fAuth">המייל שאיתו נקבע זמן האיכות</label>
+        <input id="fAuth" type="email" dir="ltr" autocomplete="email">
+        <p class="hint">רק מי שקבע את הזמן יכול לשנות או לבטל אותו.</p>
+      </div>
+      <p class="err" id="err"></p>
+      <div class="acts">
+        <button type="submit" class="btn pri" id="submit">קביעת זמן איכות</button>
+        <button type="button" class="btn plain" data-close>סגירה</button>
+      </div>
+      <button type="button" class="danger" id="cancelBtn" hidden>ביטול זמן האיכות</button>
+    </form>
+    <div class="done" id="done" hidden>
+      <svg width="80" height="80" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="36" fill="#6cbf5f" stroke="#23304a" stroke-width="3"/><path d="M24 41l11 11 22-23" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h2 id="doneTitle"></h2>
+      <p id="doneText"></p>
+      <div class="acts"><button type="button" class="btn pri" data-close>חזרה ללוח</button></div>
+    </div>
+  </div>
+</div>
+
+<style>
+.helpb{position:fixed;left:18px;bottom:18px;z-index:15;background:var(--card);color:var(--ink);border:3px solid var(--ink);border-radius:999px;padding:10px 18px;font-weight:700;font-size:15px;min-height:48px;display:flex;align-items:center;gap:8px;box-shadow:4px 4px 0 var(--sun)}
+.helpb:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
+.helpb b{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--coral);color:#fff;font-size:16px}
+.hsheet{max-width:420px}
+.hsheet .sbody{padding:22px}
+.hsheet p{margin:0 0 16px}
+.ch{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:18px;border:3px solid var(--ink);text-decoration:none;color:var(--ink);background:var(--card);margin-bottom:12px;box-shadow:4px 4px 0 var(--line)}
+.ch:hover{transform:translateY(-2px)}
+.ch:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
+.ch i{flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center}
+.ch strong{display:block;font-size:17px}.ch span{font-size:15px;color:var(--mute)}
+.wa i{background:#25d366}.ml i{background:var(--plum)}
+</style>
+<button class="helpb" id="helpBtn" type="button"><b>?</b>אני לא מסתדר/ת · תקלה</button>
+<div class="ov" id="helpOv" hidden>
+  <div class="sheet hsheet" role="dialog" aria-modal="true" aria-labelledby="hTitle">
+    <div class="shead"><div><h2 id="hTitle">צריכים עזרה?</h2><p>משהו לא עובד או לא ברור</p></div></div>
+    <div class="sbody">
+      <p>דברו איתי ואני אסדר את זה:</p>
+      <a class="ch wa" href="https://wa.me/972542881160" target="_blank" rel="noopener"><i><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.4-.3z"/></svg></i><div><strong>שיחה בוואטסאפ</strong><span dir="ltr">054-2881160</span></div></a>
+      <a class="ch ml" href="mailto:ehudnaos@gmail.com?subject=%D7%A2%D7%96%D7%A8%D7%94%20%D7%A2%D7%9D%20%D7%9C%D7%95%D7%97%20%D7%96%D7%9E%D7%A0%D7%99%20%D7%94%D7%90%D7%99%D7%9B%D7%95%D7%AA%20%D7%A9%D7%9C%20%D7%A0%D7%A8%D7%99%D7%94" target="_top"><i><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></i><div><strong>שליחת מייל</strong><span dir="ltr">ehudnaos@gmail.com</span></div></a>
+      <div class="acts"><button type="button" class="btn plain" data-hclose style="flex:1;justify-content:center">סגירה</button></div>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script>
+{
+const API = 'https://script.google.com/macros/s/AKfycbzS03GgxZATqY89EI3xjToy3AlsBhrKKhcdCgo35iDlf35NvwouvRLNLMHl0-jXdmKX1g/exec';
+const live = /^https?:$/.test(location.protocol) && !/[?&]demo\b/.test(location.search);
+// talks to the Apps Script server without Google cookies, so visitors signed in to several Google accounts are not affected
+async function api(action, args){
+  const r = action === 'getSlots'
+    ? await fetch(API + '?action=getSlots&_=' + Date.now())
+    : await fetch(API, {method:'POST', body: JSON.stringify({action, args})});
+  const j = await r.json();
+  if (!j.ok) throw new Error(j.error || 'משהו השתבש, נסו שוב');
+  return j.data;
+}
+const $ = s => document.querySelector(s);
+const OPEN = 7*60, CLOSE = 19*60, ROWS = (CLOSE-OPEN)/60, CELLS = (CLOSE-OPEN)/30;
+const DN = ['ראשון','שני','שלישי','רביעי','חמישי','שישי','שבת'];
+const pad = n => String(n).padStart(2,'0');
+const fmt = m => pad(Math.floor(m/60)) + ':' + pad(m%60);
+const rng = (a,b) => '⁦' + fmt(a) + '–' + fmt(b) + '⁩';
+const esc = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const toDate = d => { const [y,m,x] = d.split('-').map(Number); return new Date(y,m-1,x); };
+const iso = t => t.getFullYear() + '-' + pad(t.getMonth()+1) + '-' + pad(t.getDate());
+const hpx = () => parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--h')) || 46;
+const emailOk = v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+
+/* Hebrew date */
+let HF = null; try { HF = new Intl.DateTimeFormat('he-u-ca-hebrew', {day:'numeric', month:'long'}); } catch(e){}
+function gem(n){
+  if (n === 15) return 'ט״ו'; if (n === 16) return 'ט״ז';
+  const s = ['','י','כ','ל'][Math.floor(n/10)] + ['','א','ב','ג','ד','ה','ו','ז','ח','ט'][n%10];
+  return s.length > 1 ? s.slice(0,-1) + '״' + s.slice(-1) : s + '׳';
+}
+const hebCache = {};
+function heb(d){
+  if (!HF) return '';
+  if (hebCache[d]) return hebCache[d];
+  try {
+    const p = HF.formatToParts(toDate(d));
+    let day = (p.find(x => x.type === 'day') || {}).value || '', mon = (p.find(x => x.type === 'month') || {}).value || '';
+    if (/^\d+$/.test(day)) day = gem(+day);
+    return hebCache[d] = (day + ' ' + mon).trim();
+  } catch(e){ return ''; }
+}
+
+let state = {days:[], slots:[]};
+// tokens of times booked from this browser, so their owner can change them without typing the email again
+let keys = {};
+try { keys = JSON.parse(localStorage.getItem('neria-mine') || '{}'); } catch(e){}
+const saveKeys = () => { try { localStorage.setItem('neria-mine', JSON.stringify(keys)); } catch(e){} };
+let start = 0;
+const span = () => innerWidth < 700 ? 3 : 7;
+const tint = id => { let h = 0; for (const c of String(id)) h = (h*31 + c.charCodeAt(0)) >>> 0; return 'k' + (h % 4); };
+const nowMin = () => { const n = new Date(); return n.getHours()*60 + n.getMinutes(); };
+
+function label(d){
+  const i = state.days.indexOf(d), t = toDate(d);
+  return {name: i === 0 ? 'היום' : i === 1 ? 'מחר' : 'יום ' + DN[t.getDay()], short: DN[t.getDay()], num: t.getDate(), date: t.getDate() + '.' + (t.getMonth()+1), heb: heb(d)};
+}
+const find = id => state.slots.find(r => r.id === id);
+function covered(d){
+  const c = new Array(CELLS).fill(0);
+  for (const r of state.slots) if (r.d === d)
+    for (let k = Math.max(0, Math.floor((r.s-OPEN)/30)); k < Math.min(CELLS, Math.ceil((r.e-OPEN)/30)); k++) c[k] = 1;
+  return c;
+}
+function lanes(items){
+  items.sort((a,b) => a.s - b.s || b.e - a.e);
+  let cluster = [], end = -1, ends = [];
+  const flush = () => { const n = ends.length; cluster.forEach(x => x.n = n); cluster = []; ends = []; };
+  for (const it of items){
+    if (it.s >= end) flush();
+    let l = ends.findIndex(e => e <= it.s);
+    if (l < 0) { l = ends.length; ends.push(0); }
+    ends[l] = it.e; it.l = l; cluster.push(it); end = Math.max(end, it.e);
+  }
+  flush();
+  return items;
+}
+
+function render(){
+  const n = Math.min(span(), state.days.length);
+  start = Math.max(0, Math.min(start, state.days.length - n));
+  const days = state.days.slice(start, start + n);
+  const H = hpx(), nowM = nowMin();
+  $('#cal').style.setProperty('--n', n);
+  $('#prev').disabled = start === 0;
+  $('#next').disabled = start + n >= state.days.length;
+  if (days.length){ const a = label(days[0]), z = label(days[days.length-1]); $('#range').textContent = a.date + ' – ' + z.date + (a.heb ? '  ·  ' + a.heb + ' – ' + z.heb : ''); }
+
+  $('#chead').innerHTML = '<div></div>' + days.map(d => {
+    const L = label(d), p = Math.round(covered(d).filter(Boolean).length / CELLS * 100), t = state.days.indexOf(d) === 0;
+    return `<div class="dh${t?' today':''}"><span class="dn">${t ? 'היום' : L.short}</span><span class="dd">${L.num}</span><span class="hd">${esc(L.heb)}</span><div class="cov"><i style="width:${p}%"></i></div><small>${p}% מכוסה</small></div>`;
+  }).join('');
+
+  const hrs = '<div class="hrs">' + Array.from({length:ROWS}, (_,h) => `<div>${pad(h+7)}:00</div>`).join('') + '</div>';
+  $('#cbody').innerHTML = hrs + days.map(d => {
+    const t = state.days.indexOf(d) === 0;
+    const items = lanes(state.slots.filter(r => r.d === d).map(r => ({...r})));
+    const evs = items.map(it => {
+      const h = (it.e - it.s)/60*H;
+      return `<div class="ev ${tint(it.id)}" data-id="${esc(it.id)}" title="${fmt(it.s)}–${fmt(it.e)}" style="top:${(it.s-OPEN)/60*H}px;height:${h}px;right:${it.l/it.n*100}%;width:${100/it.n}%"><div>${h >= 30 ? rng(it.s,it.e) : ''}</div></div>`;
+    }).join('');
+    let extra = '';
+    if (t && nowM > OPEN){
+      const y = Math.min(nowM, CLOSE) - OPEN;
+      extra = `<div class="past" style="height:${y/60*H}px"></div>` + (nowM < CLOSE ? `<div class="now" style="top:${y/60*H}px"></div>` : '');
+    }
+    return `<div class="col${t?' today':''}" data-d="${d}">${extra}${evs}</div>`;
+  }).join('');
+  stats(nowM);
+}
+
+function stats(nowM){
+  if (!state.days.length) return;
+  $('#sToday').textContent = (covered(state.days[0]).filter(Boolean).length/2) + ' / ' + ROWS;
+  const wk = state.days.slice(0,7); let tot = 0;
+  for (const d of wk) tot += covered(d).filter(Boolean).length;
+  const p = Math.round(tot/(wk.length*CELLS)*100);
+  $('#sWeek').textContent = p + '%';
+  $('#ringArc').setAttribute('stroke-dasharray', p + ' 100');
+  let gap = 'הכול מכוסה';
+  outer: for (let i = 0; i < state.days.length; i++){
+    const c = covered(state.days[i]);
+    const from = i === 0 ? Math.max(0, Math.ceil((nowM - OPEN)/30)) : 0;
+    for (let k = from; k < CELLS; k++) if (!c[k]){
+      let j = k; while (j < CELLS && !c[j]) j++;
+      gap = (i===0 ? 'היום' : i===1 ? 'מחר' : label(state.days[i]).date) + ' ' + rng(OPEN + k*30, OPEN + j*30);
+      break outer;
+    }
+  }
+  $('#sGap').textContent = gap;
+}
+
+/* dialog */
+const ov = $('#ov');
+let mode = 'add', editId = null;
+function fill(){
+  const t = []; for (let m = OPEN; m <= CLOSE; m += 30) t.push(m);
+  $('#fFrom').innerHTML = t.slice(0,-1).map(m => `<option value="${m}">${fmt(m)}</option>`).join('');
+  $('#fTo').innerHTML = t.slice(1).map(m => `<option value="${m}">${fmt(m)}</option>`).join('');
+  $('#fDay').innerHTML = state.days.map(d => { const L = label(d); return `<option value="${d}">${L.name} · ${L.date}${L.heb ? ' · ' + esc(L.heb) : ''}</option>`; }).join('');
+}
+function openAdd(d, m){
+  mode = 'add'; editId = null; fill();
+  $('#fTitle').textContent = 'זמן איכות עם נריה'; $('#fSub').textContent = 'שעות הביקור: 07:00–19:00';
+  $('#submit').textContent = 'קביעת זמן איכות'; $('#who').hidden = false; $('#auth').hidden = true; $('#cancelBtn').hidden = true;
+  let day = d;
+  if (!day) day = state.days[nowMin() >= CLOSE - 60 && state.days[1] ? 1 : 0];
+  $('#fDay').value = day;
+  const s = m != null ? m : 16*60;
+  $('#fFrom').value = Math.min(Math.max(s, OPEN), CLOSE - 30); $('#fTo').value = Math.min(+$('#fFrom').value + 120, CLOSE);
+  try { const p = JSON.parse(localStorage.getItem('neria-me') || '{}'); if (p.n) $('#fName').value = p.n; if (p.e) $('#fEmail').value = p.e; if (p.p) $('#fPhone').value = p.p; } catch(e){}
+  show();
+}
+function openEdit(id, del){
+  const b = find(id); if (!b) return toast('זמן האיכות הזה כבר לא בלוח');
+  mode = 'edit'; editId = id; fill();
+  $('#fTitle').textContent = 'שינוי או ביטול'; $('#fSub').textContent = 'אפשר להזיז, לקצר, להאריך או לבטל';
+  $('#submit').textContent = 'שמירת השינוי'; $('#who').hidden = true;
+  $('#auth').hidden = !!keys[id];
+  try { const p = JSON.parse(localStorage.getItem('neria-me') || '{}'); if (p.e) $('#fAuth').value = p.e; } catch(e){}
+  const cb = $('#cancelBtn'); cb.hidden = false; cb.classList.remove('sure'); cb.textContent = 'ביטול זמן האיכות';
+  $('#fDay').value = b.d; $('#fFrom').value = b.s; $('#fTo').value = b.e;
+  show();
+  if (del) cb.click();
+}
+function show(){ $('#form').hidden = false; $('#done').hidden = true; $('#err').textContent = ''; ov.hidden = false; preview(); $('#fDay').focus(); }
+function close(){ ov.hidden = true; }
+function preview(){
+  const s = +$('#fFrom').value, e = +$('#fTo').value;
+  const pc = m => (m - OPEN)/(CLOSE - OPEN)*100 + '%';
+  $('#pv').innerHTML = e > s ? `<i style="right:${pc(s)};width:calc(${pc(e)} - ${pc(s)})"></i>` : '';
+  $('#hint').textContent = e > s ? `${(e-s)/60} שעות` : 'שעת הסיום צריכה להיות אחרי שעת ההתחלה';
+}
+function done(title, text){ $('#doneTitle').textContent = title; $('#doneText').textContent = text; $('#form').hidden = true; $('#done').hidden = false; }
+let tt; function toast(m){ const t = $('#toast'); t.textContent = m; t.hidden = false; clearTimeout(tt); tt = setTimeout(() => t.hidden = true, 3400); }
+function auth(){
+  if (keys[editId]) return {t: keys[editId]};
+  const e = $('#fAuth').value.trim();
+  if (!emailOk(e)) { $('#err').textContent = 'נא למלא את המייל שאיתו נקבע זמן האיכות'; return null; }
+  return {email: e};
+}
+
+function call(fn, args, ok, btn){
+  const restore = btn.textContent; btn.disabled = true; btn.textContent = 'רגע…';
+  const back = () => { btn.disabled = false; btn.textContent = restore; };
+  const fail = err => { back(); $('#err').textContent = (err && err.message) || 'משהו השתבש, נסו שוב'; };
+  const win = res => { back(); ok(res); };
+  if (live) api(fn, args).then(win, fail);
+  else setTimeout(() => { try { win(demoApi[fn](...args)); } catch(e){ fail(e); } }, 350);
+}
+
+/* preview mode only: the same rules, kept in this page */
+const demoMail = {};
+function demoCheck(id, a){
+  const r = find(id); if (!r) throw new Error('זמן האיכות הזה לא נמצא');
+  if (!(a.t && a.t === 'demo-' + id) && String(a.email || '').toLowerCase() !== demoMail[id]) throw new Error('המייל לא תואם למייל שאיתו נקבע זמן האיכות הזה');
+}
+const demoApi = {
+  addSlot(p){ const id = Math.random().toString(36).slice(2,10); demoMail[id] = p.email.toLowerCase(); state.slots.push({id, d:p.d, s:p.s, e:p.e}); return {state, id, token:'demo-' + id}; },
+  updateSlot(id, a, p){ demoCheck(id, a); Object.assign(find(id), {d:p.d, s:p.s, e:p.e}); return {state, token:'demo-' + id}; },
+  cancelSlot(id, a){ demoCheck(id, a); state.slots = state.slots.filter(r => r.id !== id); return state; }
+};
+
+$('#form').addEventListener('submit', ev => {
+  ev.preventDefault();
+  const p = {d:$('#fDay').value, s:+$('#fFrom').value, e:+$('#fTo').value};
+  if (p.e <= p.s) return $('#err').textContent = 'שעת הסיום צריכה להיות אחרי שעת ההתחלה';
+  const when = label(p.d).name + ' ' + label(p.d).date + ', ' + rng(p.s,p.e);
+  if (mode === 'edit'){
+    const a = auth(); if (!a) return;
+    return call('updateSlot', [editId, a, p], res => { state = res.state; if (res.token) { keys[editId] = res.token; saveKeys(); } render(); done('עודכן!', 'זמן האיכות עכשיו: ' + when); }, $('#submit'));
+  }
+  p.name = $('#fName').value.trim(); p.email = $('#fEmail').value.trim(); p.phone = $('#fPhone').value.trim();
+  if (!p.name) return $('#err').textContent = 'נא למלא שם';
+  if (!emailOk(p.email)) return $('#err').textContent = 'נא למלא כתובת מייל תקינה';
+  try { localStorage.setItem('neria-me', JSON.stringify({n:p.name, e:p.email, p:p.phone})); } catch(e){}
+  call('addSlot', [p], res => {
+    state = res.state; keys[res.id] = res.token; saveKeys(); render();
+    done('תודה, ' + p.name + '!', 'שריינת זמן איכות עם נריה: ' + when + '. אישור נשלח אל ' + p.email + '. כדי לשנות או לבטל, לוחצים על הזמן בלוח.');
+  }, $('#submit'));
+});
+$('#cancelBtn').addEventListener('click', ev => {
+  const b = ev.currentTarget;
+  if (!b.classList.contains('sure')) { b.classList.add('sure'); b.textContent = 'לבטל באמת? לחצו שוב'; return; }
+  const a = auth(); if (!a) return;
+  call('cancelSlot', [editId, a], res => { delete keys[editId]; saveKeys(); state = res; render(); close(); toast('זמן האיכות בוטל'); }, b);
+});
+
+/* gallery viewer */
+const pols = [...document.querySelectorAll('.pol')];
+let cur = 0;
+const showPic = i => { cur = (i + pols.length) % pols.length; $('#lbImg').src = pols[cur].querySelector('img').src; $('#lb').hidden = false; };
+$('#strip').addEventListener('click', ev => { const f = ev.target.closest('.pol'); if (f) showPic(pols.indexOf(f)); });
+$('#lb').addEventListener('click', ev => {
+  if (ev.target.closest('#lbPrev')) return showPic(cur - 1);
+  if (ev.target.closest('#lbNext')) return showPic(cur + 1);
+  if (ev.target.closest('.lbframe') && !ev.target.closest('#lbX')) return;
+  $('#lb').hidden = true;
+});
+
+$('#helpBtn').addEventListener('click', () => $('#helpOv').hidden = false);
+$('#helpOv').addEventListener('click', ev => { if (ev.target.id === 'helpOv' || ev.target.closest('[data-hclose]')) $('#helpOv').hidden = true; });
+$('#bookBtn').addEventListener('click', () => openAdd());
+$('#cbody').addEventListener('click', ev => {
+  const e = ev.target.closest('.ev');
+  if (e) return openEdit(e.dataset.id);
+  const c = ev.target.closest('.col'); if (!c) return;
+  const r = c.getBoundingClientRect();
+  openAdd(c.dataset.d, OPEN + Math.max(0, Math.min(ROWS - 1, Math.floor((ev.clientY - r.top)/hpx())))*60);
+});
+$('#cbody').addEventListener('mousemove', ev => {
+  const c = ev.target.closest('.col'); const old = $('.hover');
+  if (!c || ev.target.closest('.ev')) { if (old) old.remove(); return; }
+  const h = Math.max(0, Math.min(ROWS - 1, Math.floor((ev.clientY - c.getBoundingClientRect().top)/hpx())));
+  if (old && old.parentNode === c && old.dataset.h == h) return;
+  if (old) old.remove();
+  c.insertAdjacentHTML('beforeend', `<div class="hover" data-h="${h}" style="top:${h*hpx()}px">+ ${pad(h+7)}:00</div>`);
+});
+$('#cbody').addEventListener('mouseleave', () => { const o = $('.hover'); if (o) o.remove(); });
+$('#prev').addEventListener('click', () => { start -= span(); render(); });
+$('#next').addEventListener('click', () => { start += span(); render(); });
+$('#toToday').addEventListener('click', () => { start = 0; render(); });
+['#fFrom','#fTo'].forEach(id => $(id).addEventListener('change', preview));
+ov.addEventListener('click', ev => { if (ev.target === ov || ev.target.closest('[data-close]')) close(); });
+document.addEventListener('keydown', ev => {
+  if (!$('#lb').hidden){ if (ev.key === 'ArrowLeft') showPic(cur + 1); if (ev.key === 'ArrowRight') showPic(cur - 1); }
+  if (ev.key === 'Escape') { if (!ov.hidden) close(); $('#lb').hidden = true; $('#helpOv').hidden = true; }
+});
+let lastSpan = span(); addEventListener('resize', () => { if (span() !== lastSpan) { lastSpan = span(); render(); } });
+
+/* wildflowers on the hills */
+{
+  const cols = ['#ffffff','#ffcf33','#b79cff','#ff8fa3','#ffffff','#ffcf33'];
+  let g = '', seed = 7; const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
+  for (let i = 0; i < 70; i++){
+    const x = rnd()*1440, y = 530 + rnd()*100, r = 3 + rnd()*4, c = cols[i % cols.length];
+    g += `<g transform="translate(${x.toFixed(0)} ${y.toFixed(0)})"><path d="M0 ${r} v${(8+rnd()*10).toFixed(0)}" stroke="#3f8f3a" stroke-width="2"/><circle r="${r.toFixed(1)}" fill="${c}"/><circle r="${(r/2.6).toFixed(1)}" fill="${c === '#ffcf33' ? '#f08c00' : '#ffcf33'}"/></g>`;
+  }
+  $('#flowers').innerHTML = g;
+}
+
+/* preview mode: two sample times by ישראל ישראלי, next Monday and Wednesday */
+function demo(){
+  const t = new Date(), days = [];
+  for (let i = 0; i < 21; i++) days.push(iso(new Date(t.getFullYear(), t.getMonth(), t.getDate()+i)));
+  const next = wd => days.find((d,i) => i > 0 && toDate(d).getDay() === wd);
+  const slots = [{id:'sample1', d:next(1), s:600, e:780}, {id:'sample2', d:next(3), s:900, e:1080}];
+  demoMail.sample1 = demoMail.sample2 = 'israel@example.com';
+  return {days, slots};
+}
+
+if (live){
+  let failed = 0;
+  const load = first => api('getSlots').then(res => {
+    failed = 0; state = res; render();
+    if (first){
+      const q = new URLSearchParams(location.search), id = q.get('manage'), t = q.get('t');
+      if (id && t){ keys[id] = t; saveKeys(); history.replaceState(null, '', location.pathname); openEdit(id); }
+    }
+  }, () => { if (++failed === 1 && !state.days.length) toast('הלוח לא נטען. בדקו את החיבור ונסו לרענן'); });
+  load(true); setInterval(() => { if (ov.hidden) load(false); }, 60000);
+} else {
+  $('#demoNote').hidden = false; state = demo(); render();
+  setInterval(() => { if (ov.hidden) render(); }, 60000);
+}
+}
+</script>
+</body>
+</html>
