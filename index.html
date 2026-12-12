@@ -401,10 +401,10 @@ function render(){
   const hrs = '<div class="hrs">' + Array.from({length:ROWS}, (_,h) => `<div>${pad(h+7)}:00</div>`).join('') + '</div>';
   $('#cbody').innerHTML = hrs + days.map(d => {
     const t = state.days.indexOf(d) === 0;
-    const items = lanes(state.slots.filter(r => r.d === d).map(r => ({...r})));
+    const items = lanes(state.slots.filter(r => r.d === d).map(r => ({...r, who: r.n})));
     const evs = items.map(it => {
       const h = (it.e - it.s)/60*H;
-      return `<div class="ev ${tint(it.id)}" data-id="${esc(it.id)}" title="${esc(it.n || '')} ${fmt(it.s)}–${fmt(it.e)}" style="top:${(it.s-OPEN)/60*H}px;height:${h}px;right:${it.l/it.n*100}%;width:${100/it.n}%"><div>${h >= 30 ? `<b>${esc(it.n || 'מישהו')}</b><span>${rng(it.s,it.e)}</span>` : `<b>${esc(it.n || '')}</b>`}</div></div>`;
+      return `<div class="ev ${tint(it.id)}" data-id="${esc(it.id)}" title="${esc(it.who || '')} ${fmt(it.s)}–${fmt(it.e)}" style="top:${(it.s-OPEN)/60*H}px;height:${h}px;right:${it.l/it.n*100}%;width:${100/it.n}%"><div>${h >= 30 ? `<b>${esc(it.who || 'מישהו')}</b><span>${rng(it.s,it.e)}</span>` : `<b>${esc(it.who || '')}</b>`}</div></div>`;
     }).join('');
     let extra = '';
     if (t && nowM > OPEN){
