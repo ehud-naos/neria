@@ -183,6 +183,7 @@ h2.hand{font-family:var(--hand);font-size:clamp(34px,5vw,44px);line-height:1;mar
 .ev div{height:100%;border-radius:12px;padding:5px 8px;font-size:13px;font-weight:700;line-height:1.25;overflow:hidden;color:#23304a;border:2px solid rgba(35,48,74,.22)}
 .k0 div{background:#c9ebff}.k1 div{background:#ffe892}.k2 div{background:#cdeebf}.k3 div{background:#e2d6ff}
 .ev.me div{background:var(--coral);color:#fff;border-color:#d94a3b;cursor:pointer;box-shadow:3px 3px 0 #d94a3b}
+.ev b{display:block;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ev span{display:block;font-weight:500;font-size:12px}
 .hover{position:absolute;inset-inline:3px;height:var(--h);border-radius:12px;border:2px dashed var(--coral);color:var(--coral);font-size:13px;font-weight:700;display:grid;place-items:center;pointer-events:none;z-index:1;background:rgba(255,107,91,.06)}
 :root{--h:46px}
@@ -252,7 +253,7 @@ input:focus-visible,select:focus-visible{outline:none;border-color:var(--plum)}
         <input id="fEmail" type="email" dir="ltr" autocomplete="email">
         <label for="fPhone">טלפון (לא חובה)</label>
         <input id="fPhone" type="tel" dir="ltr" autocomplete="tel">
-        <p class="hint">בלוח מוצגות רק השעות. השם והפרטים לא מוצגים לאף אחד.</p>
+        <p class="hint">בלוח יוצגו השם שלך והשעות. המייל והטלפון לא מוצגים לאף אחד.</p>
       </div>
       <div id="auth" hidden>
         <label for="fAuth">המייל שאיתו נקבע זמן האיכות</label>
@@ -403,7 +404,7 @@ function render(){
     const items = lanes(state.slots.filter(r => r.d === d).map(r => ({...r})));
     const evs = items.map(it => {
       const h = (it.e - it.s)/60*H;
-      return `<div class="ev ${tint(it.id)}" data-id="${esc(it.id)}" title="${fmt(it.s)}–${fmt(it.e)}" style="top:${(it.s-OPEN)/60*H}px;height:${h}px;right:${it.l/it.n*100}%;width:${100/it.n}%"><div>${h >= 30 ? rng(it.s,it.e) : ''}</div></div>`;
+      return `<div class="ev ${tint(it.id)}" data-id="${esc(it.id)}" title="${esc(it.n || '')} ${fmt(it.s)}–${fmt(it.e)}" style="top:${(it.s-OPEN)/60*H}px;height:${h}px;right:${it.l/it.n*100}%;width:${100/it.n}%"><div>${h >= 30 ? `<b>${esc(it.n || 'מישהו')}</b><span>${rng(it.s,it.e)}</span>` : `<b>${esc(it.n || '')}</b>`}</div></div>`;
     }).join('');
     let extra = '';
     if (t && nowM > OPEN){
@@ -502,7 +503,7 @@ function demoCheck(id, a){
   if (!(a.t && a.t === 'demo-' + id) && String(a.email || '').toLowerCase() !== demoMail[id]) throw new Error('המייל לא תואם למייל שאיתו נקבע זמן האיכות הזה');
 }
 const demoApi = {
-  addSlot(p){ const id = Math.random().toString(36).slice(2,10); demoMail[id] = p.email.toLowerCase(); state.slots.push({id, d:p.d, s:p.s, e:p.e}); return {state, id, token:'demo-' + id}; },
+  addSlot(p){ const id = Math.random().toString(36).slice(2,10); demoMail[id] = p.email.toLowerCase(); state.slots.push({id, d:p.d, s:p.s, e:p.e, n:p.name}); return {state, id, token:'demo-' + id}; },
   updateSlot(id, a, p){ demoCheck(id, a); Object.assign(find(id), {d:p.d, s:p.s, e:p.e}); return {state, token:'demo-' + id}; },
   cancelSlot(id, a){ demoCheck(id, a); state.slots = state.slots.filter(r => r.id !== id); return state; }
 };
@@ -590,7 +591,7 @@ function demo(){
   const t = new Date(), days = [];
   for (let i = 0; i < 21; i++) days.push(iso(new Date(t.getFullYear(), t.getMonth(), t.getDate()+i)));
   const next = wd => days.find((d,i) => i > 0 && toDate(d).getDay() === wd);
-  const slots = [{id:'sample1', d:next(1), s:600, e:780}, {id:'sample2', d:next(3), s:900, e:1080}];
+  const slots = [{id:'sample1', d:next(1), s:600, e:780, n:'ישראל ישראלי'}, {id:'sample2', d:next(3), s:900, e:1080, n:'ישראל ישראלי'}];
   demoMail.sample1 = demoMail.sample2 = 'israel@example.com';
   return {days, slots};
 }
